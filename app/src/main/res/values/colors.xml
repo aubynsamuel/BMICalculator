@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="app_background">#121523</color>
+    <color name="car_background">#2B3156</color>
+    <color name="hint_color">#D3D3D3</color>
+    <color name="green">#00FF00</color>
+    <color name="orange">#FFA500</color>
+    <color name="red">#FF0000</color>
+</resources>

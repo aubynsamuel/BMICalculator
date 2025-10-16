@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">BMI Calculator</string>
+    <string name="weight">Weight</string>
+    <string name="_0">0</string>
+    <string name="kg">kg</string>
+    <string name="normal">Normal</string>
+    <string name="underweight">Underweight</string>
+    <string name="overweight">Overweight</string>
+    <string name="obese">Obese</string>
+    <string name="you_are">You are %1$s</string>
+    <string name="health_status">Health Status</string>
+    <string name="your_bmi_is">Your BMI Is:</string>
+    <string name="kg_m2">kg/m2</string>
+    <string name="calculate_bmi">Calculate BMI</string>
+    <string name="cm">cm</string>
+    <string name="height">Height</string>
+    <string name="bmi">BMI</string>
+</resources>
